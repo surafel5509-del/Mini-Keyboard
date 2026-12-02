@@ -1,0 +1,232 @@
+name: Build Debug IPA (iOS)
+
+on:
+  push:
+    branches: [ main, "arena/*" ]
+  pull_request:
+    branches: [ main, "arena/*" ]
+  workflow_dispatch:
+    inputs:
+      configuration:
+        description: "Build configuration"
+        required: false
+        default: "Debug"
+        type: string
+      sdk:
+        description: "iOS SDK (iphoneos for device, iphonesimulator for simulator)"
+        required: false
+        default: "iphoneos"
+        type: string
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-debug-ipa:
+    # iOS apps must be built on macOS runners that have Xcode.
+    runs-on: macos-latest
+    timeout-minutes: 90
+
+    env:
+      XCODE_PROJECT: FidelKeyboard.xcodeproj
+      CONFIGURATION: ${{ github.event.inputs.configuration || 'Debug' }}
+      SDK: ${{ github.event.inputs.sdk || 'iphoneos' }}
+      IPA_NAME: FidelKeyboard-Debug
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Detect Xcode scheme automatically
+        id: detect-scheme
+        run: |
+          # List all schemes in the project and pick the best match.
+          SCHEMES=$(xcodebuild -list -project ${{ env.XCODE_PROJECT }} -json 2>/dev/null \
+            | python3 -c "import sys,json; d=json.load(sys.stdin); print('\n'.join(d['project']['schemes']))")
+          echo "Detected schemes:"
+          echo "$SCHEMES"
+
+          # Prefer a scheme whose name matches the project name.
+          PROJECT_NAME=$(basename "${{ env.XCODE_PROJECT }}" .xcodeproj)
+          MATCHED=$(echo "$SCHEMES" | grep -i "^${PROJECT_NAME}$" || true)
+          if [ -z "$MATCHED" ]; then
+            # Fall back to the first scheme listed.
+            MATCHED=$(echo "$SCHEMES" | head -1)
+          fi
+          echo "Selected scheme: $MATCHED"
+          echo "scheme=$MATCHED" >> $GITHUB_OUTPUT
+          echo "project_name=$PROJECT_NAME" >> $GITHUB_OUTPUT
+
+      - name: Detect bundle identifier automatically
+        id: detect-bundle-id
+        run: |
+          # Query build settings for the selected scheme/configuration/sdk.
+          # PRODUCT_BUNDLE_IDENTIFIER is the bundle ID.
+          BUNDLE_ID=$(xcodebuild -showBuildSettings \
+            -project ${{ env.XCODE_PROJECT }} \
+            -scheme ${{ steps.detect-scheme.outputs.scheme }} \
+            -configuration ${{ env.CONFIGURATION }} \
+            -sdk ${{ env.SDK }} \
+            2>/dev/null \
+            | grep -E '^\s*PRODUCT_BUNDLE_IDENTIFIER\s*=' \
+            | head -1 \
+            | sed -E 's/^\s*PRODUCT_BUNDLE_IDENTIFIER\s*=\s*//; s/"//g')
+
+          if [ -z "$BUNDLE_ID" ]; then
+            echo "⚠️  Could not read PRODUCT_BUNDLE_IDENTIFIER from build settings."
+            echo "bundle_id=UNKNOWN" >> $GITHUB_OUTPUT
+          else
+            echo "Detected bundle identifier: $BUNDLE_ID"
+            echo "bundle_id=$BUNDLE_ID" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Import code signing identity (only if secrets provided)
+        if: |
+          secrets.CODE_SIGNING_REQUIRED == 'YES' &&
+          secrets.DEVELOPMENT_TEAM != '' &&
+          secrets.CODE_SIGN_IDENTITY != '' &&
+          secrets.PROVISIONING_PROFILE != ''
+        run: |
+          echo "✅ Code signing secrets detected — will sign the build."
+          # Create a temporary keychain.
+          KEYCHAIN_PATH=/tmp/ios-build.keychain-db
+          security create-keychain -p "" "$KEYCHAIN_PATH"
+          security default-keychain -s "$KEYCHAIN_PATH"
+          security unlock-keychain -p "" "$KEYCHAIN_PATH"
+
+          # Import the distribution certificate.
+          echo "${{ secrets.CODE_SIGNING_CERTIFICATE }}" | base64 --decode > /tmp/cert.p12
+          security import /tmp/cert.p12 -k "$KEYCHAIN_PATH" -P "" -T /usr/bin/codesign -T /usr/bin/productbuild
+          security set-key-partition-list -S apple-tool:,apple: -s -k "" "$KEYCHAIN_PATH"
+
+          # Install the provisioning profile.
+          echo "${{ secrets.PROVISIONING_PROFILE }}" | base64 --decode > /tmp/profile.mobileprovision
+          PROFILE_UUID=$(grep -a -A1 UUID /tmp/profile.mobileprovision | grep -o '[A-F0-9]\{8\}-[A-F0-9]\{4\}-[A-F0-9]\{4\}-[A-F0-9]\{4\}-[A-F0-9]\{12\}' | head -1)
+          mkdir -p ~/Library/MobileDevice/Provisioning\ Profiles
+          cp /tmp/profile.mobileprovision ~/Library/MobileDevice/Provisioning\ Profiles/"$PROFILE_UUID.mobileprovision"
+
+          echo "signing_enabled=true" >> $GITHUB_OUTPUT
+          echo "keychain_path=$KEYCHAIN_PATH" >> $GITHUB_OUTPUT
+        id: signing
+
+      - name: Build Debug app for ${{ env.SDK }}
+        id: build
+        run: |
+          set -o pipefail
+
+          BUILD_FLAGS=(
+            -project ${{ env.XCODE_PROJECT }}
+            -scheme ${{ steps.detect-scheme.outputs.scheme }}
+            -configuration ${{ env.CONFIGURATION }}
+            -sdk ${{ env.SDK }}
+            -derivedDataPath ./build/DerivedData
+            SWIFT_VERSION=5.9
+            GCC_GENERATE_DEBUGGING_SYMBOLS=YES
+          )
+
+          # Code signing: only enforce if signing was configured above.
+          if [ "${{ steps.signing.outputs.signing_enabled }}" = "true" ]; then
+            echo "🔐 Building with code signing..."
+            BUILD_FLAGS+=(
+              CODE_SIGN_STYLE=Manual
+              CODE_SIGN_IDENTITY="${{ secrets.CODE_SIGN_IDENTITY }}"
+              DEVELOPMENT_TEAM="${{ secrets.DEVELOPMENT_TEAM }}"
+              PROVISIONING_PROFILE_SPECIFIER="${{ secrets.PROVISIONING_PROFILE_SPECIFIER }}"
+            )
+            KEYCHAIN=${{ steps.signing.outputs.keychain_path }}
+            export OTHER_CODE_SIGN_FLAGS="--keychain $KEYCHAIN"
+          else
+            echo "🔓 Building WITHOUT code signing (unsigned Debug build)."
+            echo "   This works without an Apple Developer account but the .app will not install on a device."
+            BUILD_FLAGS+=(
+              CODE_SIGN_STYLE=Manual
+              CODE_SIGN_IDENTITY=""
+              CODE_SIGNING_ALLOWED=NO
+              CODE_SIGNING_REQUIRED=NO
+              DEVELOPMENT_TEAM=""
+            )
+          fi
+
+          echo "Running: xcodebuild ${BUILD_FLAGS[*]}"
+          xcodebuild "${BUILD_FLAGS[@]}" 2>&1 | tee build.log
+
+          # Locate the built .app bundle in DerivedData.
+          APP_PATH=$(find ./build/DerivedData -name "*.app" -maxdepth 5 -type d 2>/dev/null | head -1)
+          if [ -z "$APP_PATH" ]; then
+            echo "❌ No .app bundle found in DerivedData."
+            exit 1
+          fi
+          echo "Found .app bundle: $APP_PATH"
+          echo "app_path=$APP_PATH" >> $GITHUB_OUTPUT
+
+          # Determine the app bundle name from the .app folder name.
+          APP_BUNDLE_NAME=$(basename "$APP_PATH")
+          echo "app_bundle_name=$APP_BUNDLE_NAME" >> $GITHUB_OUTPUT
+
+      - name: Package .app into .ipa
+        id: package
+        run: |
+          APP_PATH="${{ steps.build.outputs.app_path }}"
+          APP_BUNDLE_NAME="${{ steps.build.outputs.app_bundle_name }}"
+          IPA_NAME="${{ env.IPA_NAME }}"
+          OUTPUT_DIR="./build/ipa"
+
+          # Clean and prepare the IPA payload structure.
+          rm -rf "$OUTPUT_DIR" Payload
+          mkdir -p "$OUTPUT_DIR/Payload"
+
+          # Copy the .app bundle into Payload/.
+          cp -R "$APP_PATH" "Payload/$APP_BUNDLE_NAME"
+
+          # Create the .ipa (a .zip with the Payload/ directory at root).
+          cd Payload
+          zip -r -X "../$OUTPUT_DIR/${IPA_NAME}.ipa" "$APP_BUNDLE_NAME"
+          cd ..
+
+          if [ -f "$OUTPUT_DIR/${IPA_NAME}.ipa" ]; then
+            IPA_SIZE=$(du -h "$OUTPUT_DIR/${IPA_NAME}.ipa" | cut -f1)
+            echo "✅ IPA created: $OUTPUT_DIR/${IPA_NAME}.ipa ($IPA_SIZE)"
+            echo "ipa_path=$OUTPUT_DIR/${IPA_NAME}.ipa" >> $GITHUB_OUTPUT
+            echo "ipa_size=$IPA_SIZE" >> $GITHUB_OUTPUT
+          else
+            echo "❌ IPA creation failed."
+            exit 1
+          fi
+
+      - name: Show IPA contents
+        run: |
+          echo "IPA archive contents:"
+          unzip -l "${{ steps.package.outputs.ipa_path }}"
+
+      - name: Upload IPA as GitHub Actions Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FidelKeyboard-Debug-ipa
+          path: ${{ steps.package.outputs.ipa_path }}
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Print artifact download info
+        if: always()
+        run: |
+          echo "============================================================"
+          echo "Build complete."
+          echo "IPA: ${{ steps.package.outputs.ipa_path }}"
+          echo "Size: ${{ steps.package.outputs.ipa_size }}"
+          echo "Bundle ID: ${{ steps.detect-bundle-id.outputs.bundle_id }}"
+          echo "Scheme: ${{ steps.detect-scheme.outputs.scheme }}"
+          echo "SDK: ${{ env.SDK }}"
+          echo "Signing: ${{ steps.signing.outputs.signing_enabled == 'true' && 'enabled' || 'disabled (unsigned)' }}"
+          echo "============================================================"
+          echo ""
+          echo "Download the IPA from the 'Artifacts' section of this Actions run."
+          echo ""
+          echo "Note: An unsigned Debug IPA cannot be installed on a physical iPhone."
+          echo "To install on a device, add Apple Developer signing secrets:"
+          echo "  CODE_SIGNING_REQUIRED, DEVELOPMENT_TEAM, CODE_SIGN_IDENTITY,"
+          echo "  CODE_SIGNING_CERTIFICATE (base64 .p12), PROVISIONING_PROFILE (base64 .mobileprovision)"
+          echo "============================================================"

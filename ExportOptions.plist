@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+      ExportOptions.plist — configure this for .ipa export via GitHub Actions.
+
+      Methods:
+        app-store   → upload to App Store Connect (requires App Store distribution cert + profile)
+        ad-hoc      → install on registered test devices (requires Ad Hoc cert + profile)
+        development → install on registered devices during development
+        enterprise  → in-house distribution (requires Enterprise cert + profile)
+
+      Steps to enable signed .ipa export on GitHub Actions:
+        1. Choose a method and set "method" below.
+        2. Add these secrets to your GitHub repo (Settings → Secrets and variables → Actions):
+             CODE_SIGNING_REQUIRED = YES
+             DEVELOPMENT_TEAM      = <your Apple Team ID>
+             CODE_SIGN_IDENTITY    = "Apple Distribution: <Team Name> (<Team ID>)"
+             PROVISIONING_PROFILE  = <base64-encoded .mobileprovision contents>
+        3. Import the cert + profile in the workflow (see ios-build.yml).
+        4. Re-run the workflow; the "Export .ipa" step will produce build/ipa/FidelKeyboard.ipa
+    -->
+    <key>method</key>
+    <string>ad-hoc</string>
+
+    <key>teamID</key>
+    <string>YOUR_TEAM_ID_HERE</string>
+
+    <!-- Optional: Signing certificate and provisioning profile can be specified here too,
+         but it's cleaner to inject them via environment variables in the workflow. -->
+    <key>signingCertificate</key>
+    <string></string>
+    <key>signingStyle</key>
+    <string>manual</string>
+    <key>stripSwiftSymbols</key>
+    <true/>
+    <key>uploadBitcode</key>
+    <false/>
+    <key>uploadSymbols</key>
+    <false/>
+    <key>compileBitcode</key>
+    <false/>
+</dict>
+</plist>

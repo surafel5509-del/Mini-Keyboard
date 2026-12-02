@@ -1,0 +1,2241 @@
+{
+ "families": [
+  {
+   "id": "ha",
+   "base": "ሀ",
+   "baseCodePoint": 4608,
+   "members": [
+    {
+     "char": "ሀ",
+     "codePoint": 4608,
+     "unicodeName": "HA",
+     "form": "A"
+    },
+    {
+     "char": "ሁ",
+     "codePoint": 4609,
+     "unicodeName": "HU",
+     "form": "U"
+    },
+    {
+     "char": "ሂ",
+     "codePoint": 4610,
+     "unicodeName": "HI",
+     "form": "I"
+    },
+    {
+     "char": "ሃ",
+     "codePoint": 4611,
+     "unicodeName": "HAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሄ",
+     "codePoint": 4612,
+     "unicodeName": "HEE",
+     "form": "EE"
+    },
+    {
+     "char": "ህ",
+     "codePoint": 4613,
+     "unicodeName": "HE",
+     "form": "E"
+    },
+    {
+     "char": "ሆ",
+     "codePoint": 4614,
+     "unicodeName": "HO",
+     "form": "O"
+    },
+    {
+     "char": "ሇ",
+     "codePoint": 4615,
+     "unicodeName": "HOA",
+     "form": "OA"
+    }
+   ]
+  },
+  {
+   "id": "la",
+   "base": "ለ",
+   "baseCodePoint": 4616,
+   "members": [
+    {
+     "char": "ለ",
+     "codePoint": 4616,
+     "unicodeName": "LA",
+     "form": "A"
+    },
+    {
+     "char": "ሉ",
+     "codePoint": 4617,
+     "unicodeName": "LU",
+     "form": "U"
+    },
+    {
+     "char": "ሊ",
+     "codePoint": 4618,
+     "unicodeName": "LI",
+     "form": "I"
+    },
+    {
+     "char": "ላ",
+     "codePoint": 4619,
+     "unicodeName": "LAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሌ",
+     "codePoint": 4620,
+     "unicodeName": "LEE",
+     "form": "EE"
+    },
+    {
+     "char": "ል",
+     "codePoint": 4621,
+     "unicodeName": "LE",
+     "form": "E"
+    },
+    {
+     "char": "ሎ",
+     "codePoint": 4622,
+     "unicodeName": "LO",
+     "form": "O"
+    },
+    {
+     "char": "ሏ",
+     "codePoint": 4623,
+     "unicodeName": "LWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "hha",
+   "base": "ሐ",
+   "baseCodePoint": 4624,
+   "members": [
+    {
+     "char": "ሐ",
+     "codePoint": 4624,
+     "unicodeName": "HHA",
+     "form": "A"
+    },
+    {
+     "char": "ሑ",
+     "codePoint": 4625,
+     "unicodeName": "HHU",
+     "form": "U"
+    },
+    {
+     "char": "ሒ",
+     "codePoint": 4626,
+     "unicodeName": "HHI",
+     "form": "I"
+    },
+    {
+     "char": "ሓ",
+     "codePoint": 4627,
+     "unicodeName": "HHAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሔ",
+     "codePoint": 4628,
+     "unicodeName": "HHEE",
+     "form": "EE"
+    },
+    {
+     "char": "ሕ",
+     "codePoint": 4629,
+     "unicodeName": "HHE",
+     "form": "E"
+    },
+    {
+     "char": "ሖ",
+     "codePoint": 4630,
+     "unicodeName": "HHO",
+     "form": "O"
+    },
+    {
+     "char": "ሗ",
+     "codePoint": 4631,
+     "unicodeName": "HHWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ma",
+   "base": "መ",
+   "baseCodePoint": 4632,
+   "members": [
+    {
+     "char": "መ",
+     "codePoint": 4632,
+     "unicodeName": "MA",
+     "form": "A"
+    },
+    {
+     "char": "ሙ",
+     "codePoint": 4633,
+     "unicodeName": "MU",
+     "form": "U"
+    },
+    {
+     "char": "ሚ",
+     "codePoint": 4634,
+     "unicodeName": "MI",
+     "form": "I"
+    },
+    {
+     "char": "ማ",
+     "codePoint": 4635,
+     "unicodeName": "MAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሜ",
+     "codePoint": 4636,
+     "unicodeName": "MEE",
+     "form": "EE"
+    },
+    {
+     "char": "ም",
+     "codePoint": 4637,
+     "unicodeName": "ME",
+     "form": "E"
+    },
+    {
+     "char": "ሞ",
+     "codePoint": 4638,
+     "unicodeName": "MO",
+     "form": "O"
+    },
+    {
+     "char": "ሟ",
+     "codePoint": 4639,
+     "unicodeName": "MWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "sza",
+   "base": "ሠ",
+   "baseCodePoint": 4640,
+   "members": [
+    {
+     "char": "ሠ",
+     "codePoint": 4640,
+     "unicodeName": "SZA",
+     "form": "A"
+    },
+    {
+     "char": "ሡ",
+     "codePoint": 4641,
+     "unicodeName": "SZU",
+     "form": "U"
+    },
+    {
+     "char": "ሢ",
+     "codePoint": 4642,
+     "unicodeName": "SZI",
+     "form": "I"
+    },
+    {
+     "char": "ሣ",
+     "codePoint": 4643,
+     "unicodeName": "SZAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሤ",
+     "codePoint": 4644,
+     "unicodeName": "SZEE",
+     "form": "EE"
+    },
+    {
+     "char": "ሥ",
+     "codePoint": 4645,
+     "unicodeName": "SZE",
+     "form": "E"
+    },
+    {
+     "char": "ሦ",
+     "codePoint": 4646,
+     "unicodeName": "SZO",
+     "form": "O"
+    },
+    {
+     "char": "ሧ",
+     "codePoint": 4647,
+     "unicodeName": "SZWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ra",
+   "base": "ረ",
+   "baseCodePoint": 4648,
+   "members": [
+    {
+     "char": "ረ",
+     "codePoint": 4648,
+     "unicodeName": "RA",
+     "form": "A"
+    },
+    {
+     "char": "ሩ",
+     "codePoint": 4649,
+     "unicodeName": "RU",
+     "form": "U"
+    },
+    {
+     "char": "ሪ",
+     "codePoint": 4650,
+     "unicodeName": "RI",
+     "form": "I"
+    },
+    {
+     "char": "ራ",
+     "codePoint": 4651,
+     "unicodeName": "RAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሬ",
+     "codePoint": 4652,
+     "unicodeName": "REE",
+     "form": "EE"
+    },
+    {
+     "char": "ር",
+     "codePoint": 4653,
+     "unicodeName": "RE",
+     "form": "E"
+    },
+    {
+     "char": "ሮ",
+     "codePoint": 4654,
+     "unicodeName": "RO",
+     "form": "O"
+    },
+    {
+     "char": "ሯ",
+     "codePoint": 4655,
+     "unicodeName": "RWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "sa",
+   "base": "ሰ",
+   "baseCodePoint": 4656,
+   "members": [
+    {
+     "char": "ሰ",
+     "codePoint": 4656,
+     "unicodeName": "SA",
+     "form": "A"
+    },
+    {
+     "char": "ሱ",
+     "codePoint": 4657,
+     "unicodeName": "SU",
+     "form": "U"
+    },
+    {
+     "char": "ሲ",
+     "codePoint": 4658,
+     "unicodeName": "SI",
+     "form": "I"
+    },
+    {
+     "char": "ሳ",
+     "codePoint": 4659,
+     "unicodeName": "SAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሴ",
+     "codePoint": 4660,
+     "unicodeName": "SEE",
+     "form": "EE"
+    },
+    {
+     "char": "ስ",
+     "codePoint": 4661,
+     "unicodeName": "SE",
+     "form": "E"
+    },
+    {
+     "char": "ሶ",
+     "codePoint": 4662,
+     "unicodeName": "SO",
+     "form": "O"
+    },
+    {
+     "char": "ሷ",
+     "codePoint": 4663,
+     "unicodeName": "SWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "sha",
+   "base": "ሸ",
+   "baseCodePoint": 4664,
+   "members": [
+    {
+     "char": "ሸ",
+     "codePoint": 4664,
+     "unicodeName": "SHA",
+     "form": "A"
+    },
+    {
+     "char": "ሹ",
+     "codePoint": 4665,
+     "unicodeName": "SHU",
+     "form": "U"
+    },
+    {
+     "char": "ሺ",
+     "codePoint": 4666,
+     "unicodeName": "SHI",
+     "form": "I"
+    },
+    {
+     "char": "ሻ",
+     "codePoint": 4667,
+     "unicodeName": "SHAA",
+     "form": "AA"
+    },
+    {
+     "char": "ሼ",
+     "codePoint": 4668,
+     "unicodeName": "SHEE",
+     "form": "EE"
+    },
+    {
+     "char": "ሽ",
+     "codePoint": 4669,
+     "unicodeName": "SHE",
+     "form": "E"
+    },
+    {
+     "char": "ሾ",
+     "codePoint": 4670,
+     "unicodeName": "SHO",
+     "form": "O"
+    },
+    {
+     "char": "ሿ",
+     "codePoint": 4671,
+     "unicodeName": "SHWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "qa",
+   "base": "ቀ",
+   "baseCodePoint": 4672,
+   "members": [
+    {
+     "char": "ቀ",
+     "codePoint": 4672,
+     "unicodeName": "QA",
+     "form": "A"
+    },
+    {
+     "char": "ቁ",
+     "codePoint": 4673,
+     "unicodeName": "QU",
+     "form": "U"
+    },
+    {
+     "char": "ቂ",
+     "codePoint": 4674,
+     "unicodeName": "QI",
+     "form": "I"
+    },
+    {
+     "char": "ቃ",
+     "codePoint": 4675,
+     "unicodeName": "QAA",
+     "form": "AA"
+    },
+    {
+     "char": "ቄ",
+     "codePoint": 4676,
+     "unicodeName": "QEE",
+     "form": "EE"
+    },
+    {
+     "char": "ቅ",
+     "codePoint": 4677,
+     "unicodeName": "QE",
+     "form": "E"
+    },
+    {
+     "char": "ቆ",
+     "codePoint": 4678,
+     "unicodeName": "QO",
+     "form": "O"
+    },
+    {
+     "char": "ቇ",
+     "codePoint": 4679,
+     "unicodeName": "QOA",
+     "form": "OA"
+    },
+    {
+     "char": "ቈ",
+     "codePoint": 4680,
+     "unicodeName": "QWA",
+     "form": "WA"
+    },
+    {
+     "char": "ቊ",
+     "codePoint": 4682,
+     "unicodeName": "QWI",
+     "form": "WI"
+    },
+    {
+     "char": "ቋ",
+     "codePoint": 4683,
+     "unicodeName": "QWAA",
+     "form": "WAA"
+    },
+    {
+     "char": "ቌ",
+     "codePoint": 4684,
+     "unicodeName": "QWEE",
+     "form": "WEE"
+    },
+    {
+     "char": "ቍ",
+     "codePoint": 4685,
+     "unicodeName": "QWE",
+     "form": "WE"
+    }
+   ]
+  },
+  {
+   "id": "qha",
+   "base": "ቐ",
+   "baseCodePoint": 4688,
+   "members": [
+    {
+     "char": "ቐ",
+     "codePoint": 4688,
+     "unicodeName": "QHA",
+     "form": "A"
+    },
+    {
+     "char": "ቑ",
+     "codePoint": 4689,
+     "unicodeName": "QHU",
+     "form": "U"
+    },
+    {
+     "char": "ቒ",
+     "codePoint": 4690,
+     "unicodeName": "QHI",
+     "form": "I"
+    },
+    {
+     "char": "ቓ",
+     "codePoint": 4691,
+     "unicodeName": "QHAA",
+     "form": "AA"
+    },
+    {
+     "char": "ቔ",
+     "codePoint": 4692,
+     "unicodeName": "QHEE",
+     "form": "EE"
+    },
+    {
+     "char": "ቕ",
+     "codePoint": 4693,
+     "unicodeName": "QHE",
+     "form": "E"
+    },
+    {
+     "char": "ቖ",
+     "codePoint": 4694,
+     "unicodeName": "QHO",
+     "form": "O"
+    },
+    {
+     "char": "ቘ",
+     "codePoint": 4696,
+     "unicodeName": "QHWA",
+     "form": "WA"
+    },
+    {
+     "char": "ቚ",
+     "codePoint": 4698,
+     "unicodeName": "QHWI",
+     "form": "WI"
+    },
+    {
+     "char": "ቛ",
+     "codePoint": 4699,
+     "unicodeName": "QHWAA",
+     "form": "WAA"
+    },
+    {
+     "char": "ቜ",
+     "codePoint": 4700,
+     "unicodeName": "QHWEE",
+     "form": "WEE"
+    },
+    {
+     "char": "ቝ",
+     "codePoint": 4701,
+     "unicodeName": "QHWE",
+     "form": "WE"
+    }
+   ]
+  },
+  {
+   "id": "ba",
+   "base": "በ",
+   "baseCodePoint": 4704,
+   "members": [
+    {
+     "char": "በ",
+     "codePoint": 4704,
+     "unicodeName": "BA",
+     "form": "A"
+    },
+    {
+     "char": "ቡ",
+     "codePoint": 4705,
+     "unicodeName": "BU",
+     "form": "U"
+    },
+    {
+     "char": "ቢ",
+     "codePoint": 4706,
+     "unicodeName": "BI",
+     "form": "I"
+    },
+    {
+     "char": "ባ",
+     "codePoint": 4707,
+     "unicodeName": "BAA",
+     "form": "AA"
+    },
+    {
+     "char": "ቤ",
+     "codePoint": 4708,
+     "unicodeName": "BEE",
+     "form": "EE"
+    },
+    {
+     "char": "ብ",
+     "codePoint": 4709,
+     "unicodeName": "BE",
+     "form": "E"
+    },
+    {
+     "char": "ቦ",
+     "codePoint": 4710,
+     "unicodeName": "BO",
+     "form": "O"
+    },
+    {
+     "char": "ቧ",
+     "codePoint": 4711,
+     "unicodeName": "BWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "va",
+   "base": "ቨ",
+   "baseCodePoint": 4712,
+   "members": [
+    {
+     "char": "ቨ",
+     "codePoint": 4712,
+     "unicodeName": "VA",
+     "form": "A"
+    },
+    {
+     "char": "ቩ",
+     "codePoint": 4713,
+     "unicodeName": "VU",
+     "form": "U"
+    },
+    {
+     "char": "ቪ",
+     "codePoint": 4714,
+     "unicodeName": "VI",
+     "form": "I"
+    },
+    {
+     "char": "ቫ",
+     "codePoint": 4715,
+     "unicodeName": "VAA",
+     "form": "AA"
+    },
+    {
+     "char": "ቬ",
+     "codePoint": 4716,
+     "unicodeName": "VEE",
+     "form": "EE"
+    },
+    {
+     "char": "ቭ",
+     "codePoint": 4717,
+     "unicodeName": "VE",
+     "form": "E"
+    },
+    {
+     "char": "ቮ",
+     "codePoint": 4718,
+     "unicodeName": "VO",
+     "form": "O"
+    },
+    {
+     "char": "ቯ",
+     "codePoint": 4719,
+     "unicodeName": "VWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ta",
+   "base": "ተ",
+   "baseCodePoint": 4720,
+   "members": [
+    {
+     "char": "ተ",
+     "codePoint": 4720,
+     "unicodeName": "TA",
+     "form": "A"
+    },
+    {
+     "char": "ቱ",
+     "codePoint": 4721,
+     "unicodeName": "TU",
+     "form": "U"
+    },
+    {
+     "char": "ቲ",
+     "codePoint": 4722,
+     "unicodeName": "TI",
+     "form": "I"
+    },
+    {
+     "char": "ታ",
+     "codePoint": 4723,
+     "unicodeName": "TAA",
+     "form": "AA"
+    },
+    {
+     "char": "ቴ",
+     "codePoint": 4724,
+     "unicodeName": "TEE",
+     "form": "EE"
+    },
+    {
+     "char": "ት",
+     "codePoint": 4725,
+     "unicodeName": "TE",
+     "form": "E"
+    },
+    {
+     "char": "ቶ",
+     "codePoint": 4726,
+     "unicodeName": "TO",
+     "form": "O"
+    },
+    {
+     "char": "ቷ",
+     "codePoint": 4727,
+     "unicodeName": "TWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ca",
+   "base": "ቸ",
+   "baseCodePoint": 4728,
+   "members": [
+    {
+     "char": "ቸ",
+     "codePoint": 4728,
+     "unicodeName": "CA",
+     "form": "A"
+    },
+    {
+     "char": "ቹ",
+     "codePoint": 4729,
+     "unicodeName": "CU",
+     "form": "U"
+    },
+    {
+     "char": "ቺ",
+     "codePoint": 4730,
+     "unicodeName": "CI",
+     "form": "I"
+    },
+    {
+     "char": "ቻ",
+     "codePoint": 4731,
+     "unicodeName": "CAA",
+     "form": "AA"
+    },
+    {
+     "char": "ቼ",
+     "codePoint": 4732,
+     "unicodeName": "CEE",
+     "form": "EE"
+    },
+    {
+     "char": "ች",
+     "codePoint": 4733,
+     "unicodeName": "CE",
+     "form": "E"
+    },
+    {
+     "char": "ቾ",
+     "codePoint": 4734,
+     "unicodeName": "CO",
+     "form": "O"
+    },
+    {
+     "char": "ቿ",
+     "codePoint": 4735,
+     "unicodeName": "CWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "xa",
+   "base": "ኀ",
+   "baseCodePoint": 4736,
+   "members": [
+    {
+     "char": "ኀ",
+     "codePoint": 4736,
+     "unicodeName": "XA",
+     "form": "A"
+    },
+    {
+     "char": "ኁ",
+     "codePoint": 4737,
+     "unicodeName": "XU",
+     "form": "U"
+    },
+    {
+     "char": "ኂ",
+     "codePoint": 4738,
+     "unicodeName": "XI",
+     "form": "I"
+    },
+    {
+     "char": "ኃ",
+     "codePoint": 4739,
+     "unicodeName": "XAA",
+     "form": "AA"
+    },
+    {
+     "char": "ኄ",
+     "codePoint": 4740,
+     "unicodeName": "XEE",
+     "form": "EE"
+    },
+    {
+     "char": "ኅ",
+     "codePoint": 4741,
+     "unicodeName": "XE",
+     "form": "E"
+    },
+    {
+     "char": "ኆ",
+     "codePoint": 4742,
+     "unicodeName": "XO",
+     "form": "O"
+    },
+    {
+     "char": "ኇ",
+     "codePoint": 4743,
+     "unicodeName": "XOA",
+     "form": "OA"
+    },
+    {
+     "char": "ኈ",
+     "codePoint": 4744,
+     "unicodeName": "XWA",
+     "form": "WA"
+    },
+    {
+     "char": "ኊ",
+     "codePoint": 4746,
+     "unicodeName": "XWI",
+     "form": "WI"
+    },
+    {
+     "char": "ኋ",
+     "codePoint": 4747,
+     "unicodeName": "XWAA",
+     "form": "WAA"
+    },
+    {
+     "char": "ኌ",
+     "codePoint": 4748,
+     "unicodeName": "XWEE",
+     "form": "WEE"
+    },
+    {
+     "char": "ኍ",
+     "codePoint": 4749,
+     "unicodeName": "XWE",
+     "form": "WE"
+    }
+   ]
+  },
+  {
+   "id": "na",
+   "base": "ነ",
+   "baseCodePoint": 4752,
+   "members": [
+    {
+     "char": "ነ",
+     "codePoint": 4752,
+     "unicodeName": "NA",
+     "form": "A"
+    },
+    {
+     "char": "ኑ",
+     "codePoint": 4753,
+     "unicodeName": "NU",
+     "form": "U"
+    },
+    {
+     "char": "ኒ",
+     "codePoint": 4754,
+     "unicodeName": "NI",
+     "form": "I"
+    },
+    {
+     "char": "ና",
+     "codePoint": 4755,
+     "unicodeName": "NAA",
+     "form": "AA"
+    },
+    {
+     "char": "ኔ",
+     "codePoint": 4756,
+     "unicodeName": "NEE",
+     "form": "EE"
+    },
+    {
+     "char": "ን",
+     "codePoint": 4757,
+     "unicodeName": "NE",
+     "form": "E"
+    },
+    {
+     "char": "ኖ",
+     "codePoint": 4758,
+     "unicodeName": "NO",
+     "form": "O"
+    },
+    {
+     "char": "ኗ",
+     "codePoint": 4759,
+     "unicodeName": "NWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "nya",
+   "base": "ኘ",
+   "baseCodePoint": 4760,
+   "members": [
+    {
+     "char": "ኘ",
+     "codePoint": 4760,
+     "unicodeName": "NYA",
+     "form": "A"
+    },
+    {
+     "char": "ኙ",
+     "codePoint": 4761,
+     "unicodeName": "NYU",
+     "form": "U"
+    },
+    {
+     "char": "ኚ",
+     "codePoint": 4762,
+     "unicodeName": "NYI",
+     "form": "I"
+    },
+    {
+     "char": "ኛ",
+     "codePoint": 4763,
+     "unicodeName": "NYAA",
+     "form": "AA"
+    },
+    {
+     "char": "ኜ",
+     "codePoint": 4764,
+     "unicodeName": "NYEE",
+     "form": "EE"
+    },
+    {
+     "char": "ኝ",
+     "codePoint": 4765,
+     "unicodeName": "NYE",
+     "form": "E"
+    },
+    {
+     "char": "ኞ",
+     "codePoint": 4766,
+     "unicodeName": "NYO",
+     "form": "O"
+    },
+    {
+     "char": "ኟ",
+     "codePoint": 4767,
+     "unicodeName": "NYWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "glottalA",
+   "base": "አ",
+   "baseCodePoint": 4768,
+   "members": [
+    {
+     "char": "አ",
+     "codePoint": 4768,
+     "unicodeName": "GLOTTAL A",
+     "form": "A"
+    },
+    {
+     "char": "ኡ",
+     "codePoint": 4769,
+     "unicodeName": "GLOTTAL U",
+     "form": "U"
+    },
+    {
+     "char": "ኢ",
+     "codePoint": 4770,
+     "unicodeName": "GLOTTAL I",
+     "form": "I"
+    },
+    {
+     "char": "ኣ",
+     "codePoint": 4771,
+     "unicodeName": "GLOTTAL AA",
+     "form": "AA"
+    },
+    {
+     "char": "ኤ",
+     "codePoint": 4772,
+     "unicodeName": "GLOTTAL EE",
+     "form": "EE"
+    },
+    {
+     "char": "እ",
+     "codePoint": 4773,
+     "unicodeName": "GLOTTAL E",
+     "form": "E"
+    },
+    {
+     "char": "ኦ",
+     "codePoint": 4774,
+     "unicodeName": "GLOTTAL O",
+     "form": "O"
+    },
+    {
+     "char": "ኧ",
+     "codePoint": 4775,
+     "unicodeName": "GLOTTAL WA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ka",
+   "base": "ከ",
+   "baseCodePoint": 4776,
+   "members": [
+    {
+     "char": "ከ",
+     "codePoint": 4776,
+     "unicodeName": "KA",
+     "form": "A"
+    },
+    {
+     "char": "ኩ",
+     "codePoint": 4777,
+     "unicodeName": "KU",
+     "form": "U"
+    },
+    {
+     "char": "ኪ",
+     "codePoint": 4778,
+     "unicodeName": "KI",
+     "form": "I"
+    },
+    {
+     "char": "ካ",
+     "codePoint": 4779,
+     "unicodeName": "KAA",
+     "form": "AA"
+    },
+    {
+     "char": "ኬ",
+     "codePoint": 4780,
+     "unicodeName": "KEE",
+     "form": "EE"
+    },
+    {
+     "char": "ክ",
+     "codePoint": 4781,
+     "unicodeName": "KE",
+     "form": "E"
+    },
+    {
+     "char": "ኮ",
+     "codePoint": 4782,
+     "unicodeName": "KO",
+     "form": "O"
+    },
+    {
+     "char": "ኯ",
+     "codePoint": 4783,
+     "unicodeName": "KOA",
+     "form": "OA"
+    },
+    {
+     "char": "ኰ",
+     "codePoint": 4784,
+     "unicodeName": "KWA",
+     "form": "WA"
+    },
+    {
+     "char": "ኲ",
+     "codePoint": 4786,
+     "unicodeName": "KWI",
+     "form": "WI"
+    },
+    {
+     "char": "ኳ",
+     "codePoint": 4787,
+     "unicodeName": "KWAA",
+     "form": "WAA"
+    },
+    {
+     "char": "ኴ",
+     "codePoint": 4788,
+     "unicodeName": "KWEE",
+     "form": "WEE"
+    },
+    {
+     "char": "ኵ",
+     "codePoint": 4789,
+     "unicodeName": "KWE",
+     "form": "WE"
+    }
+   ]
+  },
+  {
+   "id": "kxa",
+   "base": "ኸ",
+   "baseCodePoint": 4792,
+   "members": [
+    {
+     "char": "ኸ",
+     "codePoint": 4792,
+     "unicodeName": "KXA",
+     "form": "A"
+    },
+    {
+     "char": "ኹ",
+     "codePoint": 4793,
+     "unicodeName": "KXU",
+     "form": "U"
+    },
+    {
+     "char": "ኺ",
+     "codePoint": 4794,
+     "unicodeName": "KXI",
+     "form": "I"
+    },
+    {
+     "char": "ኻ",
+     "codePoint": 4795,
+     "unicodeName": "KXAA",
+     "form": "AA"
+    },
+    {
+     "char": "ኼ",
+     "codePoint": 4796,
+     "unicodeName": "KXEE",
+     "form": "EE"
+    },
+    {
+     "char": "ኽ",
+     "codePoint": 4797,
+     "unicodeName": "KXE",
+     "form": "E"
+    },
+    {
+     "char": "ኾ",
+     "codePoint": 4798,
+     "unicodeName": "KXO",
+     "form": "O"
+    },
+    {
+     "char": "ዀ",
+     "codePoint": 4800,
+     "unicodeName": "KXWA",
+     "form": "WA"
+    },
+    {
+     "char": "ዂ",
+     "codePoint": 4802,
+     "unicodeName": "KXWI",
+     "form": "WI"
+    },
+    {
+     "char": "ዃ",
+     "codePoint": 4803,
+     "unicodeName": "KXWAA",
+     "form": "WAA"
+    },
+    {
+     "char": "ዄ",
+     "codePoint": 4804,
+     "unicodeName": "KXWEE",
+     "form": "WEE"
+    },
+    {
+     "char": "ዅ",
+     "codePoint": 4805,
+     "unicodeName": "KXWE",
+     "form": "WE"
+    }
+   ]
+  },
+  {
+   "id": "wa",
+   "base": "ወ",
+   "baseCodePoint": 4808,
+   "members": [
+    {
+     "char": "ወ",
+     "codePoint": 4808,
+     "unicodeName": "WA",
+     "form": "WA"
+    },
+    {
+     "char": "ዉ",
+     "codePoint": 4809,
+     "unicodeName": "WU",
+     "form": "U"
+    },
+    {
+     "char": "ዊ",
+     "codePoint": 4810,
+     "unicodeName": "WI",
+     "form": "WI"
+    },
+    {
+     "char": "ዋ",
+     "codePoint": 4811,
+     "unicodeName": "WAA",
+     "form": "WAA"
+    },
+    {
+     "char": "ዌ",
+     "codePoint": 4812,
+     "unicodeName": "WEE",
+     "form": "WEE"
+    },
+    {
+     "char": "ው",
+     "codePoint": 4813,
+     "unicodeName": "WE",
+     "form": "WE"
+    },
+    {
+     "char": "ዎ",
+     "codePoint": 4814,
+     "unicodeName": "WO",
+     "form": "O"
+    },
+    {
+     "char": "ዏ",
+     "codePoint": 4815,
+     "unicodeName": "WOA",
+     "form": "OA"
+    }
+   ]
+  },
+  {
+   "id": "pharyngealA",
+   "base": "ዐ",
+   "baseCodePoint": 4816,
+   "members": [
+    {
+     "char": "ዐ",
+     "codePoint": 4816,
+     "unicodeName": "PHARYNGEAL A",
+     "form": "A"
+    },
+    {
+     "char": "ዑ",
+     "codePoint": 4817,
+     "unicodeName": "PHARYNGEAL U",
+     "form": "U"
+    },
+    {
+     "char": "ዒ",
+     "codePoint": 4818,
+     "unicodeName": "PHARYNGEAL I",
+     "form": "I"
+    },
+    {
+     "char": "ዓ",
+     "codePoint": 4819,
+     "unicodeName": "PHARYNGEAL AA",
+     "form": "AA"
+    },
+    {
+     "char": "ዔ",
+     "codePoint": 4820,
+     "unicodeName": "PHARYNGEAL EE",
+     "form": "EE"
+    },
+    {
+     "char": "ዕ",
+     "codePoint": 4821,
+     "unicodeName": "PHARYNGEAL E",
+     "form": "E"
+    },
+    {
+     "char": "ዖ",
+     "codePoint": 4822,
+     "unicodeName": "PHARYNGEAL O",
+     "form": "O"
+    }
+   ]
+  },
+  {
+   "id": "za",
+   "base": "ዘ",
+   "baseCodePoint": 4824,
+   "members": [
+    {
+     "char": "ዘ",
+     "codePoint": 4824,
+     "unicodeName": "ZA",
+     "form": "A"
+    },
+    {
+     "char": "ዙ",
+     "codePoint": 4825,
+     "unicodeName": "ZU",
+     "form": "U"
+    },
+    {
+     "char": "ዚ",
+     "codePoint": 4826,
+     "unicodeName": "ZI",
+     "form": "I"
+    },
+    {
+     "char": "ዛ",
+     "codePoint": 4827,
+     "unicodeName": "ZAA",
+     "form": "AA"
+    },
+    {
+     "char": "ዜ",
+     "codePoint": 4828,
+     "unicodeName": "ZEE",
+     "form": "EE"
+    },
+    {
+     "char": "ዝ",
+     "codePoint": 4829,
+     "unicodeName": "ZE",
+     "form": "E"
+    },
+    {
+     "char": "ዞ",
+     "codePoint": 4830,
+     "unicodeName": "ZO",
+     "form": "O"
+    },
+    {
+     "char": "ዟ",
+     "codePoint": 4831,
+     "unicodeName": "ZWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "zha",
+   "base": "ዠ",
+   "baseCodePoint": 4832,
+   "members": [
+    {
+     "char": "ዠ",
+     "codePoint": 4832,
+     "unicodeName": "ZHA",
+     "form": "A"
+    },
+    {
+     "char": "ዡ",
+     "codePoint": 4833,
+     "unicodeName": "ZHU",
+     "form": "U"
+    },
+    {
+     "char": "ዢ",
+     "codePoint": 4834,
+     "unicodeName": "ZHI",
+     "form": "I"
+    },
+    {
+     "char": "ዣ",
+     "codePoint": 4835,
+     "unicodeName": "ZHAA",
+     "form": "AA"
+    },
+    {
+     "char": "ዤ",
+     "codePoint": 4836,
+     "unicodeName": "ZHEE",
+     "form": "EE"
+    },
+    {
+     "char": "ዥ",
+     "codePoint": 4837,
+     "unicodeName": "ZHE",
+     "form": "E"
+    },
+    {
+     "char": "ዦ",
+     "codePoint": 4838,
+     "unicodeName": "ZHO",
+     "form": "O"
+    },
+    {
+     "char": "ዧ",
+     "codePoint": 4839,
+     "unicodeName": "ZHWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ya",
+   "base": "የ",
+   "baseCodePoint": 4840,
+   "members": [
+    {
+     "char": "የ",
+     "codePoint": 4840,
+     "unicodeName": "YA",
+     "form": "A"
+    },
+    {
+     "char": "ዩ",
+     "codePoint": 4841,
+     "unicodeName": "YU",
+     "form": "U"
+    },
+    {
+     "char": "ዪ",
+     "codePoint": 4842,
+     "unicodeName": "YI",
+     "form": "I"
+    },
+    {
+     "char": "ያ",
+     "codePoint": 4843,
+     "unicodeName": "YAA",
+     "form": "AA"
+    },
+    {
+     "char": "ዬ",
+     "codePoint": 4844,
+     "unicodeName": "YEE",
+     "form": "EE"
+    },
+    {
+     "char": "ይ",
+     "codePoint": 4845,
+     "unicodeName": "YE",
+     "form": "E"
+    },
+    {
+     "char": "ዮ",
+     "codePoint": 4846,
+     "unicodeName": "YO",
+     "form": "O"
+    },
+    {
+     "char": "ዯ",
+     "codePoint": 4847,
+     "unicodeName": "YOA",
+     "form": "OA"
+    }
+   ]
+  },
+  {
+   "id": "da",
+   "base": "ደ",
+   "baseCodePoint": 4848,
+   "members": [
+    {
+     "char": "ደ",
+     "codePoint": 4848,
+     "unicodeName": "DA",
+     "form": "A"
+    },
+    {
+     "char": "ዱ",
+     "codePoint": 4849,
+     "unicodeName": "DU",
+     "form": "U"
+    },
+    {
+     "char": "ዲ",
+     "codePoint": 4850,
+     "unicodeName": "DI",
+     "form": "I"
+    },
+    {
+     "char": "ዳ",
+     "codePoint": 4851,
+     "unicodeName": "DAA",
+     "form": "AA"
+    },
+    {
+     "char": "ዴ",
+     "codePoint": 4852,
+     "unicodeName": "DEE",
+     "form": "EE"
+    },
+    {
+     "char": "ድ",
+     "codePoint": 4853,
+     "unicodeName": "DE",
+     "form": "E"
+    },
+    {
+     "char": "ዶ",
+     "codePoint": 4854,
+     "unicodeName": "DO",
+     "form": "O"
+    },
+    {
+     "char": "ዷ",
+     "codePoint": 4855,
+     "unicodeName": "DWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "dda",
+   "base": "ዸ",
+   "baseCodePoint": 4856,
+   "members": [
+    {
+     "char": "ዸ",
+     "codePoint": 4856,
+     "unicodeName": "DDA",
+     "form": "A"
+    },
+    {
+     "char": "ዹ",
+     "codePoint": 4857,
+     "unicodeName": "DDU",
+     "form": "U"
+    },
+    {
+     "char": "ዺ",
+     "codePoint": 4858,
+     "unicodeName": "DDI",
+     "form": "I"
+    },
+    {
+     "char": "ዻ",
+     "codePoint": 4859,
+     "unicodeName": "DDAA",
+     "form": "AA"
+    },
+    {
+     "char": "ዼ",
+     "codePoint": 4860,
+     "unicodeName": "DDEE",
+     "form": "EE"
+    },
+    {
+     "char": "ዽ",
+     "codePoint": 4861,
+     "unicodeName": "DDE",
+     "form": "E"
+    },
+    {
+     "char": "ዾ",
+     "codePoint": 4862,
+     "unicodeName": "DDO",
+     "form": "O"
+    },
+    {
+     "char": "ዿ",
+     "codePoint": 4863,
+     "unicodeName": "DDWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ja",
+   "base": "ጀ",
+   "baseCodePoint": 4864,
+   "members": [
+    {
+     "char": "ጀ",
+     "codePoint": 4864,
+     "unicodeName": "JA",
+     "form": "A"
+    },
+    {
+     "char": "ጁ",
+     "codePoint": 4865,
+     "unicodeName": "JU",
+     "form": "U"
+    },
+    {
+     "char": "ጂ",
+     "codePoint": 4866,
+     "unicodeName": "JI",
+     "form": "I"
+    },
+    {
+     "char": "ጃ",
+     "codePoint": 4867,
+     "unicodeName": "JAA",
+     "form": "AA"
+    },
+    {
+     "char": "ጄ",
+     "codePoint": 4868,
+     "unicodeName": "JEE",
+     "form": "EE"
+    },
+    {
+     "char": "ጅ",
+     "codePoint": 4869,
+     "unicodeName": "JE",
+     "form": "E"
+    },
+    {
+     "char": "ጆ",
+     "codePoint": 4870,
+     "unicodeName": "JO",
+     "form": "O"
+    },
+    {
+     "char": "ጇ",
+     "codePoint": 4871,
+     "unicodeName": "JWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "ga",
+   "base": "ገ",
+   "baseCodePoint": 4872,
+   "members": [
+    {
+     "char": "ገ",
+     "codePoint": 4872,
+     "unicodeName": "GA",
+     "form": "A"
+    },
+    {
+     "char": "ጉ",
+     "codePoint": 4873,
+     "unicodeName": "GU",
+     "form": "U"
+    },
+    {
+     "char": "ጊ",
+     "codePoint": 4874,
+     "unicodeName": "GI",
+     "form": "I"
+    },
+    {
+     "char": "ጋ",
+     "codePoint": 4875,
+     "unicodeName": "GAA",
+     "form": "AA"
+    },
+    {
+     "char": "ጌ",
+     "codePoint": 4876,
+     "unicodeName": "GEE",
+     "form": "EE"
+    },
+    {
+     "char": "ግ",
+     "codePoint": 4877,
+     "unicodeName": "GE",
+     "form": "E"
+    },
+    {
+     "char": "ጎ",
+     "codePoint": 4878,
+     "unicodeName": "GO",
+     "form": "O"
+    },
+    {
+     "char": "ጏ",
+     "codePoint": 4879,
+     "unicodeName": "GOA",
+     "form": "OA"
+    },
+    {
+     "char": "ጐ",
+     "codePoint": 4880,
+     "unicodeName": "GWA",
+     "form": "WA"
+    },
+    {
+     "char": "ጒ",
+     "codePoint": 4882,
+     "unicodeName": "GWI",
+     "form": "WI"
+    },
+    {
+     "char": "ጓ",
+     "codePoint": 4883,
+     "unicodeName": "GWAA",
+     "form": "WAA"
+    },
+    {
+     "char": "ጔ",
+     "codePoint": 4884,
+     "unicodeName": "GWEE",
+     "form": "WEE"
+    },
+    {
+     "char": "ጕ",
+     "codePoint": 4885,
+     "unicodeName": "GWE",
+     "form": "WE"
+    }
+   ]
+  },
+  {
+   "id": "gga",
+   "base": "ጘ",
+   "baseCodePoint": 4888,
+   "members": [
+    {
+     "char": "ጘ",
+     "codePoint": 4888,
+     "unicodeName": "GGA",
+     "form": "A"
+    },
+    {
+     "char": "ጙ",
+     "codePoint": 4889,
+     "unicodeName": "GGU",
+     "form": "U"
+    },
+    {
+     "char": "ጚ",
+     "codePoint": 4890,
+     "unicodeName": "GGI",
+     "form": "I"
+    },
+    {
+     "char": "ጛ",
+     "codePoint": 4891,
+     "unicodeName": "GGAA",
+     "form": "AA"
+    },
+    {
+     "char": "ጜ",
+     "codePoint": 4892,
+     "unicodeName": "GGEE",
+     "form": "EE"
+    },
+    {
+     "char": "ጝ",
+     "codePoint": 4893,
+     "unicodeName": "GGE",
+     "form": "E"
+    },
+    {
+     "char": "ጞ",
+     "codePoint": 4894,
+     "unicodeName": "GGO",
+     "form": "O"
+    },
+    {
+     "char": "ጟ",
+     "codePoint": 4895,
+     "unicodeName": "GGWAA",
+     "form": "WAA"
+    }
+   ]
+  },
+  {
+   "id": "tha",
+   "base": "ጠ",
+   "baseCodePoint": 4896,
+   "members": [
+    {
+     "char": "ጠ",
+     "codePoint": 4896,
+     "unicodeName": "THA",
+     "form": "A"
+    },
+    {
+     "char": "ጡ",
+     "codePoint": 4897,
+     "unicodeName": "THU",
+     "form": "U"
+    },
+    {
+     "char": "ጢ",
+     "codePoint": 4898,
+     "unicodeName": "THI",
+     "form": "I"
+    },
+    {
+     "char": "ጣ",
+     "codePoint": 4899,
+     "unicodeName": "THAA",
+     "form": "AA"
+    },
+    {
+     "char": "ጤ",
+     "codePoint": 4900,
+     "unicodeName": "THEE",
+     "form": "EE"
+    },
+    {
+     "char": "ጥ",
+     "codePoint": 4901,
+     "unicodeName": "THE",
+     "form": "E"
+    },
+    {
+     "char": "ጦ",
+     "codePoint": 4902,
+     "unicodeName": "THO",
+     "form": "O"
+    },
+    {
+     "char": "ጧ",
+     "codePoint": 4903,
+     "unicodeName": "THWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "cha",
+   "base": "ጨ",
+   "baseCodePoint": 4904,
+   "members": [
+    {
+     "char": "ጨ",
+     "codePoint": 4904,
+     "unicodeName": "CHA",
+     "form": "A"
+    },
+    {
+     "char": "ጩ",
+     "codePoint": 4905,
+     "unicodeName": "CHU",
+     "form": "U"
+    },
+    {
+     "char": "ጪ",
+     "codePoint": 4906,
+     "unicodeName": "CHI",
+     "form": "I"
+    },
+    {
+     "char": "ጫ",
+     "codePoint": 4907,
+     "unicodeName": "CHAA",
+     "form": "AA"
+    },
+    {
+     "char": "ጬ",
+     "codePoint": 4908,
+     "unicodeName": "CHEE",
+     "form": "EE"
+    },
+    {
+     "char": "ጭ",
+     "codePoint": 4909,
+     "unicodeName": "CHE",
+     "form": "E"
+    },
+    {
+     "char": "ጮ",
+     "codePoint": 4910,
+     "unicodeName": "CHO",
+     "form": "O"
+    },
+    {
+     "char": "ጯ",
+     "codePoint": 4911,
+     "unicodeName": "CHWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "pha",
+   "base": "ጰ",
+   "baseCodePoint": 4912,
+   "members": [
+    {
+     "char": "ጰ",
+     "codePoint": 4912,
+     "unicodeName": "PHA",
+     "form": "A"
+    },
+    {
+     "char": "ጱ",
+     "codePoint": 4913,
+     "unicodeName": "PHU",
+     "form": "U"
+    },
+    {
+     "char": "ጲ",
+     "codePoint": 4914,
+     "unicodeName": "PHI",
+     "form": "I"
+    },
+    {
+     "char": "ጳ",
+     "codePoint": 4915,
+     "unicodeName": "PHAA",
+     "form": "AA"
+    },
+    {
+     "char": "ጴ",
+     "codePoint": 4916,
+     "unicodeName": "PHEE",
+     "form": "EE"
+    },
+    {
+     "char": "ጵ",
+     "codePoint": 4917,
+     "unicodeName": "PHE",
+     "form": "E"
+    },
+    {
+     "char": "ጶ",
+     "codePoint": 4918,
+     "unicodeName": "PHO",
+     "form": "O"
+    },
+    {
+     "char": "ጷ",
+     "codePoint": 4919,
+     "unicodeName": "PHWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "tsa",
+   "base": "ጸ",
+   "baseCodePoint": 4920,
+   "members": [
+    {
+     "char": "ጸ",
+     "codePoint": 4920,
+     "unicodeName": "TSA",
+     "form": "A"
+    },
+    {
+     "char": "ጹ",
+     "codePoint": 4921,
+     "unicodeName": "TSU",
+     "form": "U"
+    },
+    {
+     "char": "ጺ",
+     "codePoint": 4922,
+     "unicodeName": "TSI",
+     "form": "I"
+    },
+    {
+     "char": "ጻ",
+     "codePoint": 4923,
+     "unicodeName": "TSAA",
+     "form": "AA"
+    },
+    {
+     "char": "ጼ",
+     "codePoint": 4924,
+     "unicodeName": "TSEE",
+     "form": "EE"
+    },
+    {
+     "char": "ጽ",
+     "codePoint": 4925,
+     "unicodeName": "TSE",
+     "form": "E"
+    },
+    {
+     "char": "ጾ",
+     "codePoint": 4926,
+     "unicodeName": "TSO",
+     "form": "O"
+    },
+    {
+     "char": "ጿ",
+     "codePoint": 4927,
+     "unicodeName": "TSWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "tza",
+   "base": "ፀ",
+   "baseCodePoint": 4928,
+   "members": [
+    {
+     "char": "ፀ",
+     "codePoint": 4928,
+     "unicodeName": "TZA",
+     "form": "A"
+    },
+    {
+     "char": "ፁ",
+     "codePoint": 4929,
+     "unicodeName": "TZU",
+     "form": "U"
+    },
+    {
+     "char": "ፂ",
+     "codePoint": 4930,
+     "unicodeName": "TZI",
+     "form": "I"
+    },
+    {
+     "char": "ፃ",
+     "codePoint": 4931,
+     "unicodeName": "TZAA",
+     "form": "AA"
+    },
+    {
+     "char": "ፄ",
+     "codePoint": 4932,
+     "unicodeName": "TZEE",
+     "form": "EE"
+    },
+    {
+     "char": "ፅ",
+     "codePoint": 4933,
+     "unicodeName": "TZE",
+     "form": "E"
+    },
+    {
+     "char": "ፆ",
+     "codePoint": 4934,
+     "unicodeName": "TZO",
+     "form": "O"
+    },
+    {
+     "char": "ፇ",
+     "codePoint": 4935,
+     "unicodeName": "TZOA",
+     "form": "OA"
+    }
+   ]
+  },
+  {
+   "id": "fa",
+   "base": "ፈ",
+   "baseCodePoint": 4936,
+   "members": [
+    {
+     "char": "ፈ",
+     "codePoint": 4936,
+     "unicodeName": "FA",
+     "form": "A"
+    },
+    {
+     "char": "ፉ",
+     "codePoint": 4937,
+     "unicodeName": "FU",
+     "form": "U"
+    },
+    {
+     "char": "ፊ",
+     "codePoint": 4938,
+     "unicodeName": "FI",
+     "form": "I"
+    },
+    {
+     "char": "ፋ",
+     "codePoint": 4939,
+     "unicodeName": "FAA",
+     "form": "AA"
+    },
+    {
+     "char": "ፌ",
+     "codePoint": 4940,
+     "unicodeName": "FEE",
+     "form": "EE"
+    },
+    {
+     "char": "ፍ",
+     "codePoint": 4941,
+     "unicodeName": "FE",
+     "form": "E"
+    },
+    {
+     "char": "ፎ",
+     "codePoint": 4942,
+     "unicodeName": "FO",
+     "form": "O"
+    },
+    {
+     "char": "ፏ",
+     "codePoint": 4943,
+     "unicodeName": "FWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "pa",
+   "base": "ፐ",
+   "baseCodePoint": 4944,
+   "members": [
+    {
+     "char": "ፐ",
+     "codePoint": 4944,
+     "unicodeName": "PA",
+     "form": "A"
+    },
+    {
+     "char": "ፑ",
+     "codePoint": 4945,
+     "unicodeName": "PU",
+     "form": "U"
+    },
+    {
+     "char": "ፒ",
+     "codePoint": 4946,
+     "unicodeName": "PI",
+     "form": "I"
+    },
+    {
+     "char": "ፓ",
+     "codePoint": 4947,
+     "unicodeName": "PAA",
+     "form": "AA"
+    },
+    {
+     "char": "ፔ",
+     "codePoint": 4948,
+     "unicodeName": "PEE",
+     "form": "EE"
+    },
+    {
+     "char": "ፕ",
+     "codePoint": 4949,
+     "unicodeName": "PE",
+     "form": "E"
+    },
+    {
+     "char": "ፖ",
+     "codePoint": 4950,
+     "unicodeName": "PO",
+     "form": "O"
+    },
+    {
+     "char": "ፗ",
+     "codePoint": 4951,
+     "unicodeName": "PWA",
+     "form": "WA"
+    }
+   ]
+  },
+  {
+   "id": "rya",
+   "base": "ፘ",
+   "baseCodePoint": 4952,
+   "members": [
+    {
+     "char": "ፘ",
+     "codePoint": 4952,
+     "unicodeName": "RYA",
+     "form": "A"
+    }
+   ]
+  },
+  {
+   "id": "mya",
+   "base": "ፙ",
+   "baseCodePoint": 4953,
+   "members": [
+    {
+     "char": "ፙ",
+     "codePoint": 4953,
+     "unicodeName": "MYA",
+     "form": "A"
+    }
+   ]
+  },
+  {
+   "id": "fya",
+   "base": "ፚ",
+   "baseCodePoint": 4954,
+   "members": [
+    {
+     "char": "ፚ",
+     "codePoint": 4954,
+     "unicodeName": "FYA",
+     "form": "A"
+    }
+   ]
+  }
+ ],
+ "totalForms": 326
+}
